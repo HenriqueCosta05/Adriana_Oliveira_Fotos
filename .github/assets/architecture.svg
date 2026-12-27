@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" width="880" height="384" role="img" aria-labelledby="architecture-title architecture-desc">
+<title id="architecture-title">System overview</title>
+<desc id="architecture-desc">A React client calls a FastAPI back end, which stores clients, galleries, photos and financial records in MongoDB, manages calendar events and sends e-mail.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#93c5fd"/></marker></defs>
+<rect width="880" height="384" rx="12" fill="#0b1220"/>
+<text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f1f5f9">System overview</text>
+<path d="M224 196 L264 196" fill="none" stroke="#93c5fd" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M456 184 L468 184 Q476 184 476 176 L476 140 Q476 132 484 132 L496 132" fill="none" stroke="#93c5fd" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M456 208 L468 208 Q476 208 476 216 L476 252 Q476 260 484 260 L496 260" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M360 232 L360 280" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="32" y="160" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="128.0" y="192.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="32,160,192,72">React client</text>
+<text x="128.0" y="212.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="32,160,192,72">Vite + Tailwind</text>
+<rect x="264" y="160" width="192" height="72" rx="8" fill="#1e40af" stroke="#93c5fd" stroke-width="2"/>
+<text x="360.0" y="183.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="264,160,192,72">FastAPI</text>
+<text x="360.0" y="203.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="264,160,192,72">/app routes</text>
+<text x="360.0" y="221.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="264,160,192,72">localhost:8000</text>
+<rect x="496" y="96" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="592.0" y="119.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="496,96,192,72">MongoDB</text>
+<text x="592.0" y="139.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="496,96,192,72">data + GridFS</text>
+<text x="592.0" y="157.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="496,96,192,72">photo files</text>
+<rect x="496" y="224" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="592.0" y="256.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="496,224,192,72">Calendar</text>
+<text x="592.0" y="276.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="496,224,192,72">appointments</text>
+<rect x="264" y="280" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="360.0" y="312.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="264,280,192,72">E-mail</text>
+<text x="360.0" y="332.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="264,280,192,72">Outlook</text>
+</svg>

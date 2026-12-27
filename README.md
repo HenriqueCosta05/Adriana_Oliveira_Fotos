@@ -1,79 +1,48 @@
-# Projeto Interdisciplinar III - Sistema de Gerenciamento de Fotografias
+<h1 align="center">Photography Management System</h1>
+<h3 align="center">Course project: client, gallery, finance and calendar management for a photographer</h3>
 
-<div align="center">
-  <a href="https://github.com/HenriqueCosta05/Projeto_Interdisciplinar_III_FATEC">
-    <img src="app/frontend/client/public/logo.png" alt="Logo" width="80" height="80">
-  </a>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
-  <h3 align="center">Sistema de Gerenciamento de Fotografias</h3>
+Projeto Interdisciplinar III (FATEC): a small management system for a photographer, covering clients, photo galleries, financial records, appointments and a dashboard.
 
-  <p align="center">
-    Um micro-saas para fotógrafos automatizarem suas tarefas!
-    <br />
-    <a href="">Em breve - veja a aplicação em funcionamento!</a>
-    ·
-    <a href="">Reportar Bugs</a>
-  </p>
-</div>
+**Status:** course project. **Not ready for production:** the API routes do not require authentication. There are no automated tests.
 
-## Demonstração do Projeto 
+## Screenshots
 
-<img src="./1.png" />
-<img src="./2.png" />
-<img src="./3.png" />
-<img src="./4.png" />
+<img src="./1.png" alt="Screenshot 1" />
+<img src="./2.png" alt="Screenshot 2" />
+<img src="./3.png" alt="Screenshot 3" />
+<img src="./4.png" alt="Screenshot 4" />
 
-## Exemplo de funcionamento
+[Demo video](./exemplo_funcionamento.mp4)
 
-<video controls>
-  <source src="./exemplo_funcionamento.mp4" type="video/mp4" />
-</video>
+## How it works
 
-## Sobre o projeto!
+![React client calls a FastAPI back end that uses MongoDB, a calendar and e-mail](.github/assets/architecture.svg)
 
-O Micro-SaaS Adriana Oliveira Fotografias é uma solução completa e inovadora, projetada especificamente para atender às necessidades dos fotógrafos profissionais. Esta plataforma automatiza diversas tarefas diárias, permitindo que os fotógrafos concentrem-se no seu trabalho artístico enquanto o sistema cuida do restante.
+## Running the back end
 
-## Construído com
+Create a `.env` file with `ATLAS_URI` or `LOCAL_URI`, `SECRET_KEY`, `ALGORITHM`, `ACCESS_TOKEN_EXPIRE_MINUTES`, `REFRESH_TOKEN_EXPIRE_DAYS`, `OUTLOOK_EMAIL` and `OUTLOOK_PASSWORD`.
 
-- ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-- ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react)
-- ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-- ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-- ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-- ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-## Para executar o back-end
-
-```
+```bash
 cd app/backend
-```
-
-```
-python -m venv nome_do_ambiente_virtual
-```
-
-```
-nome_do_ambiente_virtual/Scripts/activate
-```
-
-```
+python -m venv .venv
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-```
 uvicorn main:app --reload --port 8000
 ```
 
-## Para executar o front-end
+## Running the front end
 
-```
+```bash
 cd app/frontend/client
-```
-
-```
 npm i
-```
-
-```
 npm run dev
 ```
